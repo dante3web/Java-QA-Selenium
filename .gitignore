@@ -1,0 +1,49 @@
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+*.code-workspace
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# Reports
+allure-results/
+allure-report/
+test-output/
+report/
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Test Resources
+screenshots/
+downloads/
+
+# Environment
+.env
+*.local.properties
